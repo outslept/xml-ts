@@ -25,11 +25,13 @@
   },
   "scripts": {
     "build": "vp pack src/xml.ts",
-    "dev": "vp pack --watch",
-    "test": "vp test",
-    "check": "vp check",
-    "prepublishOnly": "vp run build",
-    "prepare": "vp config"
+     "dev": "vp pack --watch",
+     "test": "vp test",
+     "check": "vp check",
+     "typecheck": "tsc --noEmit",
+     "bench": "node --expose-gc src/xml.bench.ts",
+     "prepublishOnly": "vp run build",
+     "prepare": "vp config"
   },
   "devDependencies": {
     "@types/jstoxml": "^5.0.0",
